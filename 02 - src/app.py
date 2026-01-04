@@ -36,6 +36,8 @@ modelo, pipeline = load_assets()
 
 # --- 3. DISEÑO DE LA BARRA LATERAL (SIDEBAR) ---
 st.sidebar.header("📊 Variables del Modelo")
+st.sidebar.info("💡 **Cómo usar:** Ajusta los indicadores económicos en los controles de abajo para ver la predicción en tiempo real.")
+st.sidebar.markdown("---")
 
 with st.sidebar.expander("📖 ¿Qué significan estos datos?"):
     st.write("**Inflación t-1/t-2:** Variación de precios en el mes anterior y hace dos meses.")
