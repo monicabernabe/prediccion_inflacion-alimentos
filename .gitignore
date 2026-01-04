@@ -1,0 +1,26 @@
+# Entornos virtuales
+env/
+venv/
+.env/
+
+# Archivos generados por Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Archivos de VSCode
+.vscode/
+
+# Archivos temporales del sistema operativo
+.DS_Store
+Thumbs.db
+
+# --- DATOS (Se quedan fuera para privacidad/limpieza) ---
+01 - data/
+
+# --- MODELOS (¡ESTO DEBE SUBIRSE PARA QUE LA APP FUNCIONE!) ---
+# Eliminamos las líneas que ignoraban los .pkl y .joblib
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
